@@ -1,0 +1,10 @@
+{
+  "name": "setlist-keys",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension for keyboard-first video navigation and setlist workflows.",
+  "scripts": {
+    "package": "sh scripts/package_extension.sh",
+    "test": "node --test"
+  }
+}
